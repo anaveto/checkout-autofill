@@ -1,0 +1,16 @@
+{
+  "name": "checkout-autofill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Userscript that fills shipping and billing details on checkout pages without submitting or clicking",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/autofill.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.63.0"
+  }
+}
